@@ -8,7 +8,7 @@ Ledger-based securities register with selective visibility under Art. 973d CO, b
 
 Swiss law lets a company issue its shares as ledger-based securities (Art. 973d CO). On a public blockchain, that register becomes visible to everyone, although a paper share register never was. This project shows that the law asks for transparency towards each holder about its own entries, not towards the world. It builds the register on CMTAT-Confidential, where balances are encrypted with fully homomorphic encryption, and adds the small off-chain service the issuer needs.
 
-The design follows the working paper *Selective Visibility in Ledger-Based Securities Registers* by Robin Lefebvre (November 2026), included in [docs/paper/](docs/paper/) as PDF and Word files.
+The design follows the working paper *Selective Visibility in Ledger-Based Securities Registers* by Robin Lefebvre, included in [docs/paper/](docs/paper/) as PDF and Word files, with the provisions it cites in full in French. It is an ongoing working paper, updated as regulation and technology evolve. It reports both Sepolia runs, on v0.3.0 and v1.0.0.
 
 ## Goal
 

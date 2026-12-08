@@ -7,7 +7,7 @@ This list is meant to be read before each milestone. Items are removed only when
 - Is the Zama KMS a 'third party' within Art. 973d para. 2 no. 4 CO? The purposive reading says no, but no court has decided. The issuer bears the risk under Art. 973i CO.
 - Which wording of the registration agreement best documents the KMS dependency and the fallback procedure? The CMTA model clauses are the starting point.
 - Once the company becomes subject to disclosure of significant shareholdings, how do confidential balances coexist with notification duties?
-- The paper refers to the list of beneficial owners of Art. 697l CO. That article was repealed with effect from 1 October 2026 by the Federal Act on the Transparency of Legal Entities of 26 September 2025. The reconciliation design and the paper must be updated to the new transparency register.
+- Art. 697j to 697m CO (list of beneficial owners) were repealed with effect from 1 October 2026 by the Federal Act on the Transparency of Legal Entities (LTPM). The paper now treats the new duties (Art. 4, 7 to 9 LTPM): the issuer, as observer of every registered balance, can identify holders above 25 % and report them. Automating that reconciliation remains open.
 
 ## Technical
 
