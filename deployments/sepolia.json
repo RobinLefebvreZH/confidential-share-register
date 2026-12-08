@@ -12,6 +12,14 @@
       "sourceCommit": "ba4885dd15a0b96c0048db1ab3833fcd01f0e757",
       "tooling": "Foundry 1.10.1, forge script --slow --skip-simulation with a fee floor",
       "usedBy": "confidential-dividends (08) as its share register"
+    },
+    "v1.0.0": {
+      "contract": "CMTATConfidentialWhitelist",
+      "version": "CMTAT-Confidential v1.0.0 (commit 285ed93, audit fixes reviewed by OpenZeppelin), allowlist variant, unmodified",
+      "address": "0x2dbFa639F5FcCEE4b3FD3208c7E03c0a3CCe2147",
+      "deployedAt": "2026-12-08",
+      "deploymentTx": "0x680381089e8b12be343b1a1f7ca4b806f6f0aa3cdada17d5f6aebe3e310ec4bb",
+      "block": 12295650
     }
   }
 }
