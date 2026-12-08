@@ -35,7 +35,7 @@ export class RegisterService {
   }
 
   // Which token this interface works on: shown in the interface and in every statement.
-  register() {
+  registerInfo() {
     return { address: this.#token, version: this.#version };
   }
 

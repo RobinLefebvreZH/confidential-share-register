@@ -57,7 +57,7 @@ export function createApp({ service, explorer = 'https://sepolia.etherscan.io', 
       if (given.length !== tokenBuf.length || !timingSafeEqual(given, tokenBuf)) return send(res, 403, { error: 'Invalid session' });
 
       const p = url.pathname.split('/').filter(Boolean);
-      if (req.method === 'GET' && p[1] === 'config') return send(res, 200, { explorer, register: service.register() });
+      if (req.method === 'GET' && p[1] === 'config') return send(res, 200, { explorer, register: service.registerInfo() });
       if (req.method === 'GET' && p[1] === 'holders' && p.length === 2) return send(res, 200, await service.status());
       if (req.method === 'GET' && p[1] === 'statements') return send(res, 200, service.statements());
       if (req.method !== 'POST') return send(res, 405, { error: 'Method not allowed' });

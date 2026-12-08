@@ -75,7 +75,7 @@ async function start() {
   const fhe = new FakeFhe(chain);
   const dir = mkdtempSync(join(tmpdir(), 'csr-test-'));
   const service = new RegisterService({
-    cast: chain, fhe, store: new Store(dir), token: TOKEN,
+    cast: chain, fhe, store: new Store(dir), token: TOKEN, version: 'v1.0.0',
     issuer: { name: 'Issuer', account: 'issuer', address: ISSUER },
     holders: [{ name: 'Holder A', account: 'a', address: A }, { name: 'Holder B', account: 'b', address: B }],
     issuerInfo: { name: 'Pilot issuer (synthetic)', uid: 'CHE-000.000.000' },
@@ -96,6 +96,8 @@ async function start() {
 test('register, issue, read own entry, read register, transfer, sign a statement', async () => {
   const { app, call, chain, dir } = await start();
   try {
+    const config = await call('/api/config');
+    assert.deepEqual(config.body.register, { address: TOKEN, version: 'v1.0.0' }, 'the page and statements name the version in use');
     assert.match((await call('/api/issue', { to: A, amount: 100 })).body.blocked, /not registered/);
     assert.equal(chain.sent.length, 0);
 
