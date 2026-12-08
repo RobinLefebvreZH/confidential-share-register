@@ -1,8 +1,0 @@
-forge-std/=lib/forge-std/src/
-@fhevm/=contracts/vendor/cmtat-confidential-v0.3.0/node_modules/@fhevm/
-@openzeppelin/=contracts/vendor/cmtat-confidential-v0.3.0/node_modules/@openzeppelin/
-CMTAT/=contracts/vendor/cmtat-confidential-v0.3.0/lib/CMTAT/
-CMTATv3.0.0/=contracts/vendor/cmtat-confidential-v0.3.0/lib/RuleEngine/lib/CMTATv3.0.0/contracts/
-RuleEngine/=contracts/vendor/cmtat-confidential-v0.3.0/lib/RuleEngine/src/
-encrypted-types/=contracts/vendor/cmtat-confidential-v0.3.0/node_modules/encrypted-types/
-cmtat-confidential/=contracts/vendor/cmtat-confidential-v0.3.0/contracts/

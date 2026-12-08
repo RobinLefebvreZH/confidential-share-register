@@ -20,7 +20,7 @@ export function buildPositionStatement({ issuer, security, holderAddress, balanc
     type: 'position-statement',
     version: 1,
     issuer: { name: issuer.name, uid: issuer.uid },
-    security: { name: security.name ?? null, isin: security.isin ?? null, tokenAddress: security.tokenAddress.toLowerCase(), chainId },
+    security: { name: security.name ?? null, isin: security.isin ?? null, standard: security.standard ?? null, tokenAddress: security.tokenAddress.toLowerCase(), chainId },
     holderAddress: holderAddress.toLowerCase(),
     balance: String(balance),
     asOfBlock: String(asOfBlock),

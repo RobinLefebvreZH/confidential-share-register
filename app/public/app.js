@@ -152,6 +152,8 @@ document.getElementById('transfer').onclick = () => busy(async () => {
   } catch (e) { say('holder-status', [e.message], 'error'); }
 });
 
-EXPLORER = (await api('config')).explorer;
+const CONFIG = await api('config');
+EXPLORER = CONFIG.explorer;
+document.getElementById('register-version').textContent = `CMTAT-Confidential ${CONFIG.register.version}`;
 await renderPublic();
 await renderStatements();

@@ -16,7 +16,11 @@
   "scripts": {
     "test": "node --test registrar/test/*.test.js test/js/*.test.js",
     "ui": "node --env-file=.env app/start.js",
-    "setup:contracts": "git submodule update --init --depth 1 && cd contracts/vendor/cmtat-confidential-v0.3.0 && git submodule update --init --depth 1 && npm ci --omit=dev --ignore-scripts --no-audit --no-fund"
+    "ui:v1": "CMTAT_VERSION=v1.0.0 node --env-file=.env app/start.js",
+    "deploy": "forge script script/Deploy.s.sol --rpc-url sepolia --broadcast --slow --skip-simulation --priority-gas-price 10000",
+    "deploy:v1": "FOUNDRY_PROFILE=v1 forge script script/Deploy.s.sol --rpc-url sepolia --broadcast --slow --skip-simulation --priority-gas-price 10000",
+    "build:contracts": "forge build && FOUNDRY_PROFILE=v1 forge build",
+    "setup:contracts": "git submodule update --init --depth 1 && for v in v0.3.0 v1.0.0; do (cd contracts/vendor/cmtat-confidential-$v && git submodule update --init --depth 1 && npm ci --omit=dev --ignore-scripts --no-audit --no-fund) || exit 1; done"
   },
   "dependencies": {
     "@zama-fhe/relayer-sdk": "0.4.5"

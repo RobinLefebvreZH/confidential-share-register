@@ -19,18 +19,24 @@ function amountOf(value) {
 const yes = (out) => String(out).trim() === 'true';
 
 export class RegisterService {
-  #cast; #fhe; #store; #token; #issuer; #holders; #issuerInfo; #chainId;
+  #cast; #fhe; #store; #token; #version; #issuer; #holders; #issuerInfo; #chainId;
 
   // issuer: { name, account, address }; holders: [{ name, account, address }]
-  constructor({ cast, fhe, store, token, issuer, holders, issuerInfo, chainId = 11155111 }) {
+  constructor({ cast, fhe, store, token, version = 'v0.3.0', issuer, holders, issuerInfo, chainId = 11155111 }) {
     this.#cast = cast;
     this.#fhe = fhe;
     this.#store = store;
     this.#token = token;
+    this.#version = version;
     this.#issuer = issuer;
     this.#holders = holders;
     this.#issuerInfo = issuerInfo;
     this.#chainId = chainId;
+  }
+
+  // Which token this interface works on: shown in the interface and in every statement.
+  register() {
+    return { address: this.#token, version: this.#version };
   }
 
   #holder(address) {
@@ -129,7 +135,7 @@ export class RegisterService {
     const { privateKey, publicKeyPem } = this.#store.signingKey();
     const document = buildPositionStatement({
       issuer: this.#issuerInfo,
-      security: { name: 'Confidential Share Pilot', tokenAddress: this.#token },
+      security: { name: 'Confidential Share Pilot', tokenAddress: this.#token, standard: `CMTAT-Confidential ${this.#version}` },
       holderAddress: h.address,
       balance: balance.toString(),
       asOfBlock: block.toString(),

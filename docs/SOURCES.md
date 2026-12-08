@@ -5,6 +5,8 @@ Only primary or highly reputable sources are used: official legal portals, regul
 | Source | Role in this project | Link |
 |---|---|---|
 | CMTAT-Confidential v0.3.0 (commit 463087c) | Confidential security token on the Zama Protocol. MPL-2.0. Audited version | [https://github.com/CMTA/CMTAT-Confidential](https://github.com/CMTA/CMTAT-Confidential) |
+| CMTAT-Confidential v1.0.0 (commit 285ed93) | Release with the audit fixes. MPL-2.0 | [https://github.com/CMTA/CMTAT-Confidential/tree/285ed93721dfbbc147932bd450aa057126e70e84](https://github.com/CMTA/CMTAT-Confidential/tree/285ed93721dfbbc147932bd450aa057126e70e84) |
+| OpenZeppelin, final audit report (9 July 2026) | Audit of commit 463087c, fixes reviewed for v1.0.0 | [https://github.com/CMTA/CMTAT-Confidential/blob/285ed93721dfbbc147932bd450aa057126e70e84/doc/audit/v1.0.0/OpenZeppelin_Audit_Reportv1.0.0.pdf](https://github.com/CMTA/CMTAT-Confidential/blob/285ed93721dfbbc147932bd450aa057126e70e84/doc/audit/v1.0.0/OpenZeppelin_Audit_Reportv1.0.0.pdf) |
 | OpenZeppelin, CMTAT-Confidential audit (21 July 2026) | Audit of commit 463087c | [https://www.openzeppelin.com/news/cmtat-confidential-audit](https://www.openzeppelin.com/news/cmtat-confidential-audit) |
 | OpenZeppelin Confidential Contracts | ERC-7984 reference implementation | [https://github.com/OpenZeppelin/openzeppelin-confidential-contracts](https://github.com/OpenZeppelin/openzeppelin-confidential-contracts) |
 | ERC-7984 | Confidential fungible token standard (draft) | [https://eips.ethereum.org/EIPS/eip-7984](https://eips.ethereum.org/EIPS/eip-7984) |

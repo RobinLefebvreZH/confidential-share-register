@@ -1,5 +1,8 @@
-# Compiles the vendored, audited CMTAT-Confidential v0.3.0 with the settings of its own
-# foundry.toml and hardhat.config.ts (solc 0.8.34, optimizer 200 runs, EVM prague).
+# Compiles the vendored CMTAT-Confidential with the settings of its own foundry.toml and
+# hardhat.config.ts (solc 0.8.34, optimizer 200 runs, EVM prague). Two profiles, one per version:
+#   default  v0.3.0, the commit audited by OpenZeppelin (463087c)
+#   v1       v1.0.0, the release with the audit fixes, reviewed by OpenZeppelin (285ed93)
+# Select v1 with FOUNDRY_PROFILE=v1 (the npm scripts do this for you).
 [profile.default]
 src = "script"
 script = "script"
@@ -11,6 +14,39 @@ evm_version = "prague"
 optimizer = true
 optimizer_runs = 200
 auto_detect_remappings = false
+remappings = [
+    "forge-std/=lib/forge-std/src/",
+    "@fhevm/=contracts/vendor/cmtat-confidential-v0.3.0/node_modules/@fhevm/",
+    "@openzeppelin/=contracts/vendor/cmtat-confidential-v0.3.0/node_modules/@openzeppelin/",
+    "CMTAT/=contracts/vendor/cmtat-confidential-v0.3.0/lib/CMTAT/",
+    "CMTATv3.0.0/=contracts/vendor/cmtat-confidential-v0.3.0/lib/RuleEngine/lib/CMTATv3.0.0/contracts/",
+    "RuleEngine/=contracts/vendor/cmtat-confidential-v0.3.0/lib/RuleEngine/src/",
+    "encrypted-types/=contracts/vendor/cmtat-confidential-v0.3.0/node_modules/encrypted-types/",
+    "cmtat-confidential/=contracts/vendor/cmtat-confidential-v0.3.0/contracts/",
+]
+
+[profile.v1]
+src = "script"
+script = "script"
+test = "test"
+out = "out-v1"
+cache_path = "cache-v1"
+libs = ["lib", "contracts/vendor/cmtat-confidential-v1.0.0/lib", "contracts/vendor/cmtat-confidential-v1.0.0/node_modules"]
+solc = "0.8.34"
+evm_version = "prague"
+optimizer = true
+optimizer_runs = 200
+auto_detect_remappings = false
+remappings = [
+    "forge-std/=lib/forge-std/src/",
+    "@fhevm/=contracts/vendor/cmtat-confidential-v1.0.0/node_modules/@fhevm/",
+    "@openzeppelin/=contracts/vendor/cmtat-confidential-v1.0.0/node_modules/@openzeppelin/",
+    "CMTAT/=contracts/vendor/cmtat-confidential-v1.0.0/lib/CMTAT/",
+    "CMTATv3.0.0/=contracts/vendor/cmtat-confidential-v1.0.0/lib/RuleEngine/lib/CMTATv3.0.0/contracts/",
+    "RuleEngine/=contracts/vendor/cmtat-confidential-v1.0.0/lib/RuleEngine/src/",
+    "encrypted-types/=contracts/vendor/cmtat-confidential-v1.0.0/node_modules/encrypted-types/",
+    "cmtat-confidential/=contracts/vendor/cmtat-confidential-v1.0.0/contracts/",
+]
 
 [rpc_endpoints]
 sepolia = "${SEPOLIA_RPC_URL}"

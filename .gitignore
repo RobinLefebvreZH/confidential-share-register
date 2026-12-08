@@ -14,7 +14,9 @@ node_modules/
 coverage/
 dist/
 out/
+out-v1/
 cache/
+cache-v1/
 
 # OS and editor files
 .DS_Store

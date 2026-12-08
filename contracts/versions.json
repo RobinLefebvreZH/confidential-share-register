@@ -6,14 +6,18 @@
       "commit": "463087cf99052235f56818617ac9548295be2f65",
       "path": "contracts/vendor/cmtat-confidential-v0.3.0",
       "audit": "https://www.openzeppelin.com/news/cmtat-confidential-audit",
-      "status": "audited by OpenZeppelin (report published 21 July 2026)"
+      "status": "the commit audited by OpenZeppelin (12 to 24 June 2026); findings open in this version",
+      "foundryProfile": "default"
     },
     "v1.0.0": {
       "repository": "https://github.com/CMTA/CMTAT-Confidential",
       "commit": "285ed93721dfbbc147932bd450aa057126e70e84",
       "path": "contracts/vendor/cmtat-confidential-v1.0.0",
-      "audit": null,
-      "status": "audit status not confirmed: testnet only until confirmed"
+      "audit": "https://github.com/CMTA/CMTAT-Confidential/blob/285ed93721dfbbc147932bd450aa057126e70e84/doc/audit/v1.0.0/OpenZeppelin_Audit_Reportv1.0.0.pdf",
+      "status": "fixes to the v0.3.0 audit made and reviewed by OpenZeppelin (final report of 9 July 2026)",
+      "foundryProfile": "v1"
     }
-  }
+  },
+  "recommended": "v1.0.0",
+  "scopeNote": "The audit covered only CMTAT-Confidential. CMTAT v3.3.0-rc1, RuleEngine, OpenZeppelin Confidential Contracts and Zama FHEVM were not in scope."
 }

@@ -1,15 +1,17 @@
 {
   "network": "sepolia",
   "chainId": 11155111,
-  "deployedAt": "2026-12-03",
-  "sourceCommit": "ba4885dd15a0b96c0048db1ab3833fcd01f0e757",
-  "tooling": "Foundry 1.10.1, forge script --slow --skip-simulation with a fee floor",
-  "contracts": {
-    "CMTATConfidentialWhitelist": {
-      "version": "CMTAT-Confidential v0.3.0 (audited, unmodified), allowlist variant",
-      "address": "0x8576b8659F0C7867DF012Bca40a78C0eE3242736"
-    }
-  },
   "zamaProtocol": "https://docs.zama.org/protocol/protocol-apps/addresses/testnet/sepolia",
-  "note": "Public addresses only. Synthetic data only. Balances and amounts are encrypted; no personal data is written to this contract."
+  "note": "Public addresses only. Synthetic data only. Balances and amounts are encrypted; no personal data is written to these contracts.",
+  "registers": {
+    "v0.3.0": {
+      "contract": "CMTATConfidentialWhitelist",
+      "version": "CMTAT-Confidential v0.3.0 (commit 463087c, audited by OpenZeppelin), allowlist variant, unmodified",
+      "address": "0x8576b8659F0C7867DF012Bca40a78C0eE3242736",
+      "deployedAt": "2026-12-03",
+      "sourceCommit": "ba4885dd15a0b96c0048db1ab3833fcd01f0e757",
+      "tooling": "Foundry 1.10.1, forge script --slow --skip-simulation with a fee floor",
+      "usedBy": "confidential-dividends (08) as its share register"
+    }
+  }
 }

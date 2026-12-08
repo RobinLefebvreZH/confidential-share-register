@@ -6,12 +6,13 @@ import {CMTATConfidentialWhitelist} from "cmtat-confidential/deployment/CMTATCon
 import {ICMTATConstructor} from "CMTAT/contracts/interfaces/technical/ICMTATConstructor.sol";
 import {IERC1643CMTAT} from "CMTAT/contracts/interfaces/tokenization/draft-IERC1643CMTAT.sol";
 
-/// @notice Sepolia deployment of the confidential share register: the audited CMTAT-Confidential v0.3.0,
-/// allowlist variant, unmodified. Balances and transfer amounts are encrypted with the Zama Protocol;
-/// only allowlisted holders can send or receive. Holders are added later from the local interface.
+/// @notice Sepolia deployment of the confidential share register: CMTAT-Confidential, allowlist variant,
+/// unmodified. Balances and transfer amounts are encrypted with the Zama Protocol; only allowlisted
+/// holders can send or receive. Holders are added later from the local interface.
 /// The broadcaster becomes the admin (issuer). Its key is never read from .env: use --account.
-///   forge script script/Deploy.s.sol --rpc-url sepolia --account <name> --broadcast --slow \
-///     --skip-simulation --with-gas-price 100000 --priority-gas-price 10000
+/// The version deployed is chosen by the Foundry profile, not by this script:
+///   v0.3.0 (default profile):  npm run deploy -- --account <name>
+///   v1.0.0 (profile v1):       npm run deploy:v1 -- --account <name>
 contract Deploy is Script {
     function run() external {
         require(block.chainid == 11155111, "Sepolia only");
@@ -27,7 +28,7 @@ contract Deploy is Script {
         );
         token.enableAllowlist(true);
         vm.stopBroadcast();
-        console.log("CMTATConfidentialWhitelist v0.3.0", address(token));
+        console.log("CMTATConfidentialWhitelist", token.version(), address(token));
         console.log("Admin (issuer)", msg.sender);
     }
 }

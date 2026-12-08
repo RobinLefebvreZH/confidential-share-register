@@ -12,7 +12,7 @@ The goal is a working proof of concept that shows the direction has real potenti
 - Deploy CMTAT-Confidential `v0.3.0`, allowlist variant, on Sepolia from the vendored submodule, compiled as audited (**deployed on Sepolia** on 3 December 2026, see README).
 - Registrar: allowlist a holder, assign the observer role, issue shares, read the register, sign position statements (**done**, in the local interface). Anchoring statement digests on-chain: to do.
 - Holder page (Helvetica, one screen): decrypt one's own balance through the Zama relayer, transfer an encrypted amount (**done**, `npm run ui`).
-- Compare v0.3.0 and v1.0.0 on the same scenario: postponed until the audit status of v1.0.0 is known.
+- Run the same scenario on v1.0.0, the release with the audit fixes (`npm run deploy:v1`, `npm run ui:v1`), and record both runs in the working paper.
 
 **Gate 1:** all tests green in CI, no personal data anywhere, a short pilot report added to `docs/`.
 
