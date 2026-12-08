@@ -8,7 +8,7 @@ Ledger-based securities register with selective visibility under Art. 973d CO, b
 
 Swiss law lets a company issue its shares as ledger-based securities (Art. 973d CO). On a public blockchain, that register becomes visible to everyone, although a paper share register never was. This project shows that the law asks for transparency towards each holder about its own entries, not towards the world. It builds the register on CMTAT-Confidential, where balances are encrypted with fully homomorphic encryption, and adds the small off-chain service the issuer needs.
 
-The design follows the working paper *Selective Visibility in Ledger-Based Securities Registers* by Robin Gregory Lefebvre (November 2026), included in [docs/paper/](docs/paper/) as PDF and Word files.
+The design follows the working paper *Selective Visibility in Ledger-Based Securities Registers* by Robin Lefebvre (November 2026), included in [docs/paper/](docs/paper/) as PDF and Word files.
 
 ## Goal
 
@@ -46,8 +46,8 @@ docs/                 architecture, legal basis, sources, open questions
 Requires Node.js 22 or later and [Foundry](https://getfoundry.sh) 1.10.1 or later.
 
 ```bash
-git clone https://github.com/RobinLefebvreZH/07-confidential-share-register.git
-cd 07-confidential-share-register
+git clone https://github.com/RobinLefebvreZH/confidential-share-register.git
+cd confidential-share-register
 npm run setup:contracts
 forge build
 npm install
@@ -129,4 +129,4 @@ Code and documentation are licensed under the [Apache License 2.0](LICENSE). The
 
 ## Author
 
-Robin Gregory Lefebvre, Zurich. [github.com/RobinLefebvreZH](https://github.com/RobinLefebvreZH)
+Robin Lefebvre, Zurich. [github.com/RobinLefebvreZH](https://github.com/RobinLefebvreZH)
