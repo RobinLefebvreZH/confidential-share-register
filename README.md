@@ -107,9 +107,12 @@ Copy `.env.example` to `.env` if you need local settings. `.env` is ignored by g
 
 | Contract | Address |
 |---|---|
-| CMTATConfidentialWhitelist, CMTAT-Confidential v0.3.0 | [0x8576b8659F0C7867DF012Bca40a78C0eE3242736](https://sepolia.etherscan.io/address/0x8576b8659F0C7867DF012Bca40a78C0eE3242736) |
+| CMTATConfidentialWhitelist, CMTAT-Confidential v0.3.0 | [0x8576b8659F0C7867DF012Bca40a78C0eE3242736](https://sepolia.etherscan.io/address/0x8576b8659F0C7867DF012Bca40a78C0eE3242736#code) |
+| CMTATConfidentialWhitelist, CMTAT-Confidential v1.0.0 | [0x2dbFa639F5FcCEE4b3FD3208c7E03c0a3CCe2147](https://sepolia.etherscan.io/address/0x2dbFa639F5FcCEE4b3FD3208c7E03c0a3CCe2147#code) |
 
-v0.3.0 deployed on 3 December 2026, allowlist switched on. The v1.0.0 address is added once deployed. Details in [deployments/sepolia.json](deployments/sepolia.json). Test network only; no personal data is written to this contract.
+v0.3.0 deployed on 3 December 2026, allowlist switched on; v1.0.0 deployed on 8 December 2026. Details in [deployments/sepolia.json](deployments/sepolia.json). Test network only; no personal data is written to these contracts.
+
+The source code of both contracts is verified on Etherscan: each link opens the **Contract** tab, where the published source can be read and compared with this repository.
 
 ## Known limitations
 
