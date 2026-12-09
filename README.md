@@ -122,7 +122,7 @@ The source code of both contracts is verified on Etherscan: each link opens the 
 - **A transfer above the balance moves zero instead of failing.** This hides the balance, but a holder must check balances after each transfer. In v1.0.0 this also applies to an account that never received tokens.
 - **Two versions, two registers.** Shares issued on the v0.3.0 token do not appear on the v1.0.0 token. Moving a real register from one to the other would need a documented migration (burn and re-issue, with the holders informed), which this pilot does not provide.
 - **Unaudited dependencies in both versions**, as set out in [Choosing a version](#choosing-a-version).
-- **Zama's relayer SDK used by the interface is deprecated** and unsupported since 6 November 2026 ([Zama change log](https://docs.zama.org/protocol/changelog)). It still works on Sepolia; a production system must move to `@zama-fhe/sdk`.
+- **Zama's client library.** The interface uses `@zama-fhe/sdk` 3.9.2, the supported SDK, which replaced the deprecated `@zama-fhe/relayer-sdk` in December 2026 ([Zama SDK documentation](https://docs.zama.org/protocol/sdk)). The contracts did not change. Decryption permits are signed by the keystore through `cast`, kept in memory only and valid for one day; no usage data is sent to Zama's relayer (telemetry off).
 - **Decryption grants cannot be withdrawn.** An observer who is removed keeps access to the values it could already read (finding of the OpenZeppelin audit).
 - **The local interface keeps keystore passwords in owner-only temporary files while it runs**, deleted when it stops, and the registrar's Ed25519 key in `~/.local/share/confidential-share-register` (owner-only, excluded from Time Machine on macOS).
 

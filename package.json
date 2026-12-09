@@ -22,10 +22,11 @@
     "build:contracts": "forge build && FOUNDRY_PROFILE=v1 forge build",
     "setup:contracts": "git submodule update --init --depth 1 && for v in v0.3.0 v1.0.0; do (cd contracts/vendor/cmtat-confidential-$v && git submodule update --init --depth 1 && npm ci --omit=dev --ignore-scripts --no-audit --no-fund) || exit 1; done"
   },
-  "dependencies": {
-    "@zama-fhe/relayer-sdk": "0.4.5"
-  },
   "overrides": {
     "ws": "8.23.1"
+  },
+  "dependencies": {
+    "@zama-fhe/sdk": "3.9.2",
+    "ethers": "6.16.0"
   }
 }

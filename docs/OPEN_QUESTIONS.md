@@ -13,7 +13,7 @@ This list is meant to be read before each milestone. Items are removed only when
 
 - The pilot can run on v0.3.0, the audited commit, or on v1.0.0, which carries the fixes reviewed by OpenZeppelin (report of 9 July 2026). In both, CMTAT v3.3.0-rc1, the RuleEngine, OpenZeppelin Confidential Contracts and Zama's FHEVM were outside the audit's scope.
 - **Zama's commercial patent licence** is needed before any commercial use, including a commercial mainnet deployment. Free for research and prototyping.
-- The relayer SDK (`@zama-fhe/relayer-sdk` 0.4.5) marks the interface used here as deprecated in favour of `@zama-fhe/sdk`. It is the line CMTAT-Confidential v0.3.0 was tested with; a move to the new SDK should follow the next CMTAT-Confidential release. It also bundles an alpha build of Zama's TFHE library (1.4.0-alpha.3).
+- The interface moved from the deprecated `@zama-fhe/relayer-sdk` 0.4.5 to `@zama-fhe/sdk` 3.9.2; the contracts are unchanged and Zama's Sepolia addresses are the same in both libraries. CMTAT-Confidential v0.3.0 was tested with the old library, so each version of the new SDK must be pinned and re-tested on Sepolia before it is used. The SDK changes quickly (3.0 to 3.9 in 2026).
 - A transfer above the sender's balance moves zero instead of reverting, by design of ERC-7984. Holders must check balances after each transfer; the interface says so.
 - Deploying the token costs much more gas on Sepolia since Glamsterdam (EIP-8037); the mainnet budget must be recalculated once it is scheduled there.
 - Snapshots of encrypted balances (needed for general meetings and dividends) are not in the audited scope.
